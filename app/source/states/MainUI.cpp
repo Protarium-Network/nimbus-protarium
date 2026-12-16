@@ -11,6 +11,7 @@
 #include <sys/stat.h>
 #include "MainUI.hpp"
 #include "../repair.hpp"
+#include "../connect.hpp"
 #include "../sysmodules/acta.hpp"
 #include "../sysmodules/httpc.hpp"
 #include "../plgldr.h"
@@ -804,6 +805,15 @@ bool MainUI::drawUI(MainStruct *mainStruct, C3D_RenderTarget* top_screen, C3D_Re
 			        LOG_NIMBUS_ERROR(mainStruct, "There is no PNID linked on this console!");
 		        }
 	        }
+        }
+
+        if (kDown & KEY_B) {
+            snprintf(mainStruct->errorString, sizeof(mainStruct->errorString), "Connecting to Protarium...");
+            mainStruct->connectDelay = 2;
+        }
+
+        if (mainStruct->connectDelay > 0 && --mainStruct->connectDelay == 0) {
+            connectProtariumAccount(mainStruct);
         }
 
         if (kDown & KEY_Y) {

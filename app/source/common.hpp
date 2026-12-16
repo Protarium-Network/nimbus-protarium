@@ -103,6 +103,7 @@ struct MainStruct {
 	bool needsReboot = false;
 	bool updateChecked = false;
 	bool repairChecked = false;
+	int connectDelay = 0; // frames to wait before the account connection, so its message is on screen while it blocks
 	bool repairAnnounced = false; // the repair blocks on the network: show a message for a frame first
 
 	char errorString[256];
