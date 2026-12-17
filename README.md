@@ -23,7 +23,11 @@ It is a fork of [Pretendo's Nimbus](https://github.com/PretendoNetwork/nimbus) w
 
 ## Protarium Connect
 
-After selecting Pretendo or Protarium and rebooting, open the Friends List once and press B on the main screen. This registers your Friends account on the Protarium servers.
+Protarium needs a one-time registration of your account:
+
+1. Select **Pretendo** first (not Protarium yet) and reboot.
+2. Open Nimbus Protarium and press **B** on the main screen. A success message appears on the top screen once you are registered on Protarium.
+3. Then select **Protarium** to connect to the network.
 
 ## Building
 
@@ -33,21 +37,6 @@ After selecting Pretendo or Protarium and rebooting, open the Friends List once 
 2. Install devkitARM, libctru 2.5.0 or later, `3ds-curl`, `3ds-mbedtls`, `3ds-zlib`, [CTRPluginFramework](https://gitlab.com/thepixellizeross/ctrpluginframework), [3gxtool](https://gitlab.com/thepixellizeross/3gxtool), [armips](https://github.com/Kingcom/armips), [makerom](https://github.com/3DSGuy/Project_CTR), [bannertool](https://github.com/Steveice10/bannertool) and [flips](https://github.com/Alcaro/Flips)
 3. Copy [decompressed `code.bin`](DECOMPRESSING.md) files from the act, friends, http, miiverse, socket and ssl sysmodules in their respective `patches` directories (any Miiverse code.bin works for the miiverse module)
 4. Run `make`
-
-## Credits
-
-Thanks to:
-
-- [pinklimes](https://github.com/gitlimes) for the CIA version banner
-- [TraceEntertains](https://github.com/TraceEntertains) for making a CIA version of Nimbus and maintaining the project
-- [DaniElectra](https://github.com/DaniElectra) for making the 3DS HTTP and Socket patches and maintaining the project
-- [SciresM](https://github.com/SciresM) for making the 3DS SSL patches
-- [zaksabeast](https://github.com/zaksabeast) for the original 3ds-Friend-Account-Manager and all the research into the friends and act system titles
-- [shutterbug2000](https://github.com/shutterbug2000) for the GUI
-- [libctru](https://github.com/devkitPro/libctru) for the `frda.c` base, homebrew template, and other library functions (and thanks to citro2d for part of a system font function)
-- [Universal-Core](https://github.com/Universal-Team/Universal-Core) for the string drawing functions
-- [Fangal-Airbag](https://github.com/Fangal-Airbag) for making the account switcher GUI support button controls
-- All other 3DS researchers
 
 ## Credits
 
